@@ -1,0 +1,2 @@
+# python
+linked list
